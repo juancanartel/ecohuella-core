@@ -17,9 +17,8 @@ eléctrico (Watts y horas de uso), aplicando principios **SOLID**, **Clean Code*
 ## Requisitos e Instalación
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/[usuario]/ecohuella-core.git
+   git clone [https://github.com/juancanartel/ecohuella-core.git](https://github.com/juancanartel/ecohuella-core.git)
    cd ecohuella-core
-   ```
 2. Crear y activar entorno virtual:
    ```bash
    python -m venv venv
