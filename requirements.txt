@@ -1,0 +1,1 @@
+# Sin dependencias externas requeridas para el módulo Core (usa solo biblioteca estándar de Python 3.11+).
